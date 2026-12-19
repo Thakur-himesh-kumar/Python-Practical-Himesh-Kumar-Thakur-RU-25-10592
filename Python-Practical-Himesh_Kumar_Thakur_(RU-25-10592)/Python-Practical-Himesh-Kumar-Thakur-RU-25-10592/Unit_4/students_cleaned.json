@@ -1,0 +1,99 @@
+{
+    "record_count": 12,
+    "threshold": 50,
+    "mean_score": 73.0,
+    "minimum_score": 39.0,
+    "maximum_score": 95.0,
+    "branch_statistics": {
+        "CSE": {
+            "count": 4,
+            "mean": 71.75,
+            "min": 39.0,
+            "max": 88.0
+        },
+        "Cybersecurity": {
+            "count": 4,
+            "mean": 80.0,
+            "min": 54.0,
+            "max": 95.0
+        },
+        "IT": {
+            "count": 4,
+            "mean": 67.25,
+            "min": 48.0,
+            "max": 81.0
+        }
+    },
+    "filtered_records": [
+        {
+            "ID": 1,
+            "Name": "Aarav",
+            "Branch": "CSE",
+            "Score": 88.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 2,
+            "Name": "Riya",
+            "Branch": "Cybersecurity",
+            "Score": 92.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 3,
+            "Name": "Kabir",
+            "Branch": "CSE",
+            "Score": 76.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 4,
+            "Name": "Neha",
+            "Branch": "IT",
+            "Score": 67.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 5,
+            "Name": "Ishaan",
+            "Branch": "Cybersecurity",
+            "Score": 54.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 6,
+            "Name": "Meera",
+            "Branch": "IT",
+            "Score": 81.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 8,
+            "Name": "Sara",
+            "Branch": "Cybersecurity",
+            "Score": 95.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 9,
+            "Name": "Dev",
+            "Branch": "IT",
+            "Score": 73.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 10,
+            "Name": "Anaya",
+            "Branch": "CSE",
+            "Score": 84.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 12,
+            "Name": "Pooja",
+            "Branch": "Cybersecurity",
+            "Score": 79.0,
+            "Status": "Pass"
+        }
+    ]
+}
